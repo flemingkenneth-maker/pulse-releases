@@ -15,8 +15,8 @@ There's no account, no cloud and no tracking.
 
 Ignore the files ending in `.sha256`: they're checksums Pulse uses to check its updates.
 
-**Mac:** unzip, drag Pulse into Applications, open it, then go to System Settings → Privacy & Security and
-click **Open Anyway** (needed once, because Pulse isn't registered with Apple).
+**Mac:** unzip, drag Pulse into Applications and open it. If your Mac asks, click **Open**. Pulse is signed with an
+Apple Developer ID and checked by Apple.
 **Windows:** run the installer; if Windows says it protected your PC, click **More info → Run anyway**.
 
 ## Your data
