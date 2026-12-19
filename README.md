@@ -30,6 +30,10 @@ About › Updates.
 Search comes with a few dozen foods, and you can add your own. For thousands more, download USDA's free
 **SR Legacy** (JSON) file or the full CSV download and load it from the bottom of the Food diary. It stays on your computer.
 
+## Privacy
+
+Pulse doesn't send us your health log: [privacy policy](https://williamandsimon.com/pulse-privacy).
+
 ## Your data
 
 Kept in `~/Library/Application Support/Pulse` (Mac) or `%APPDATA%\Pulse` (Windows), with daily backups.
