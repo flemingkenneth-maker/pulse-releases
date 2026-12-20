@@ -37,4 +37,4 @@ Pulse doesn't send us your health log: [privacy policy](https://williamandsimon.
 ## Your data
 
 Kept in `~/Library/Application Support/Pulse` (Mac) or `%APPDATA%\Pulse` (Windows), with daily backups.
-The files are not encrypted by Pulse: turn on FileVault or BitLocker. Removing the app leaves them in place.
+Pulse asks for your agreement first, then encrypts your log, backups, imported files and documents on your computer. Save the recovery code it gives you. About › Delete everything removes it all. Removing the app leaves them in place.
