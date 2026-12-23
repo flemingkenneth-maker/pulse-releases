@@ -15,7 +15,7 @@ There's no account, no cloud and no tracking.
 
 Ignore the files ending in `.sha256`: they're checksums BlueSoil Health uses to check its updates.
 
-**Mac:** open the disk image, drag Pulse (BlueSoil Health) onto Applications and open it from there. If your Mac asks, click **Open**. BlueSoil Health is signed with an
+**Mac:** open the disk image, drag **BlueSoil Health** onto Applications and open it from there. Already have the old app, called **Pulse**? Quit it and move it to the Trash first. Your data stays. If your Mac asks, click **Open**. BlueSoil Health is signed with an
 Apple Developer ID and checked by Apple.
 **Windows:** run the installer; if Windows says it protected your PC, click **More info → Run anyway**.
 
